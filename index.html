@@ -9,174 +9,214 @@
     <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
+<body id="home">
 
-    <!-- 1. แถบเมนูด้านบน (Sticky Navigation Bar) -->
-    <header class="navbar">
-        <div class="container nav-container">
-            <a href="#top" class="brand">
-                <img src="images/logo.png" alt="PIXEL HUB Logo" class="nav-logo">
-                <span class="brand-name">PIXEL HUB</span>
+    <!-- Header & Sticky Navigation -->
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="#home" class="brand">
+                <img src="images/logo.png" alt="PIXEL HUB Logo" class="brand-logo">
+                <span class="brand-title">PIXEL <span>HUB</span></span>
             </a>
-            
-            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนู">
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="เปิดเมนูนำทาง">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
-            <nav class="nav-menu" id="navMenu">
-                <a href="#features" class="nav-link">จุดเด่น</a>
-                <a href="#products" class="nav-link">สินค้า</a>
-                <a href="#promotion" class="nav-link">โปรโมชั่น</a>
-                <a href="#promotion" class="btn btn-nav">โปรโมชั่นเซต 799.-</a>
+            <nav class="navbar" id="navbarMenu">
+                <a href="#home" class="nav-item active">
+                    <img src="images/icon-home.png" alt="หน้าแรก" class="nav-icon">
+                    <span>หน้าแรก</span>
+                </a>
+                <a href="#features" class="nav-item">
+                    <img src="images/icon-features.png" alt="จุดเด่น" class="nav-icon">
+                    <span>จุดเด่น</span>
+                </a>
+                <a href="#products" class="nav-item">
+                    <img src="images/icon-products.png" alt="สินค้า" class="nav-icon">
+                    <span>สินค้า</span>
+                </a>
+                <a href="#promotion" class="nav-item">
+                    <img src="images/icon-promotion.png" alt="โปรโมชั่น" class="nav-icon">
+                    <span>โปรโมชั่น</span>
+                </a>
+                <a href="#footer" class="nav-item nav-cta">
+                    <img src="images/icon-contact.png" alt="ติดต่อเรา" class="nav-icon">
+                    <span>ติดต่อเรา</span>
+                </a>
             </nav>
         </div>
     </header>
 
-    <!-- 2. ส่วนต้อนรับหลัก (Hero Section) -->
+    <!-- Hero Section -->
     <section class="hero">
-        <div class="container hero-grid">
-            <div class="hero-content">
-                <span class="hero-badge">TECH & GADGET STORE</span>
-                <h1>Upgrade Your Everyday Tech</h1>
-                <p>รวมอุปกรณ์เสริมที่ช่วยให้การทำงานและความบันเทิงสะดวกยิ่งขึ้น ดีไซน์ทันสมัย ตอบโจทย์ทุกไลฟ์สไตล์ดิจิทัล</p>
-                <div class="hero-actions">
-                    <a href="#products" class="btn btn-primary">ดูสินค้าทั้งหมด</a>
-                    <a href="#promotion" class="btn btn-outline">โปรโมชั่นสุดคุ้ม</a>
-                </div>
+        <div class="container">
+            <div class="hero-banner-frame">
+                <img src="images/banner.jpg" alt="PIXEL HUB Upgrade Your Everyday Tech" class="hero-banner-img">
             </div>
-            <div class="hero-banner-wrapper">
-                <img src="images/banner.jpg" alt="PIXEL HUB Banner" class="hero-banner">
+            <div class="hero-content-bar">
+                <div class="hero-text">
+                    <span class="tag-pill">GADGET & ACCESSORIES</span>
+                    <h1>Upgrade Your Everyday Tech</h1>
+                    <p>รวมอุปกรณ์เสริมที่ช่วยให้การทำงานและความบันเทิงสะดวกยิ่งขึ้น ดีไซน์ทันสมัย ใช้งานง่าย รองรับไลฟ์สไตล์ดิจิทัลของนักศึกษา เกมเมอร์ และวัยทำงาน</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">เลือกดูสินค้า</a>
+                    <a href="#promotion" class="btn btn-secondary">โปรโมชั่นเซต 799.-</a>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- 3. จุดเด่นของร้าน (Features Section) -->
+    <!-- Features Section -->
     <section id="features" class="features">
         <div class="container">
-            <div class="section-header">
-                <h2>ทำไมต้องเลือก PIXEL HUB</h2>
-                <p>ยกระดับประสบการณ์การใช้งานสมาร์ตโฟนและอุปกรณ์ดิจิทัลของคุณให้คล่องตัวกว่าที่เคย</p>
+            <div class="section-heading">
+                <h2>จุดเด่นของ PIXEL HUB</h2>
+                <p>ยกระดับการใช้งานสมาร์ตโฟนและอุปกรณ์ดิจิทัลให้คล่องตัวในทุกวัน</p>
             </div>
             <div class="features-grid">
                 <div class="feature-card">
-                    <div class="feature-icon-box">
-                        <img src="images/icon-01.png" alt="ดีไซน์ใช้งานง่าย">
+                    <div class="feature-icon">
+                        <img src="images/icon-features.png" alt="ดีไซน์ใช้งานง่าย">
                     </div>
                     <h3>ดีไซน์ใช้งานง่าย</h3>
-                    <p>ออกแบบตามหลักสรีรศาสตร์ พกพาสะดวก เชื่อมต่อและพร้อมใช้งานได้ทันที</p>
+                    <p>ออกแบบตามหลักสรีรศาสตร์ พกพาสะดวก เชื่อมต่อและพร้อมใช้งานได้ทันทีไม่ซับซ้อน</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon-box">
-                        <img src="images/icon-02.png" alt="รองรับไลฟ์สไตล์ดิจิทัล">
+                    <div class="feature-icon">
+                        <img src="images/icon-home.png" alt="รองรับไลฟ์สไตล์ดิจิทัล">
                     </div>
                     <h3>รองรับไลฟ์สไตล์ดิจิทัล</h3>
-                    <p>ตอบโจทย์ทั้งการเรียน การทำงาน และการเล่นเกมได้อย่างลื่นไหลไม่มีสะดุด</p>
+                    <p>ตอบโจทย์ทั้งการเรียนออนไลน์ การทำงาน และการเล่นเกมได้อย่างลื่นไหล</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon-box">
-                        <img src="images/icon-03.png" alt="เลือกอุปกรณ์ได้หลากหลาย">
+                    <div class="feature-icon">
+                        <img src="images/icon-products.png" alt="เลือกอุปกรณ์ได้หลากหลาย">
                     </div>
                     <h3>เลือกอุปกรณ์ได้หลากหลาย</h3>
-                    <p>คัดสรร Gadget คุณภาพที่ออกแบบมาให้ใช้งานร่วมกันได้อย่างลงตัว</p>
+                    <p>คัดสรรอุปกรณ์เสริมคุณภาพที่ทำงานร่วมกันได้อย่างลงตัวในสไตล์คุณ</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 4. รายการสินค้า (Products Showcase) -->
+    <!-- Products Section -->
     <section id="products" class="products">
         <div class="container">
-            <div class="section-header">
+            <div class="section-heading">
                 <h2>สินค้าแนะนำ</h2>
-                <p>อุปกรณ์เสริมคู่ใจสำหรับคนรุ่นใหม่และโต๊ะทำงานยุคดิจิทัล</p>
+                <p>อุปกรณ์เสริมคู่ใจสำหรับสมาร์ตโฟนและโต๊ะทำงานยุคใหม่</p>
             </div>
             <div class="products-grid">
-                <!-- สินค้า 1 -->
-                <div class="product-card">
-                    <div class="product-image-box">
-                        <img src="images/product-01.jpg" alt="Wireless Earbuds">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="images/product-01.jpg" alt="Wireless Earbuds ราคา 599 บาท">
                     </div>
-                    <div class="product-body">
+                    <div class="product-info">
                         <h3>Wireless Earbuds</h3>
-                        <p class="product-desc">หูฟังไร้สายดีไซน์มินิมอล เสียงคมชัด เชื่อมต่อเสถียร ใช้งานได้ตลอดวัน</p>
-                        <div class="product-footer">
-                            <span class="product-price">599 บาท</span>
-                            <button class="btn btn-primary order-trigger" data-product="Wireless Earbuds — ราคา 599 บาท">สั่งซื้อสินค้า</button>
+                        <p>หูฟังไร้สายเสียงคมชัด เบสแน่น น้ำหนักเบา พกพาสะดวก ใช้งานได้นานตลอดวัน</p>
+                        <div class="product-bottom">
+                            <div class="price-box">
+                                <span class="price-label">ราคาเพียง</span>
+                                <span class="price-value">599 บาท</span>
+                            </div>
+                            <button class="btn btn-primary order-btn" data-name="Wireless Earbuds" data-price="599 บาท">สั่งซื้อสินค้า</button>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- สินค้า 2 -->
-                <div class="product-card">
-                    <div class="product-image-box">
-                        <img src="images/product-02.jpg" alt="Aluminum Phone Stand">
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="images/product-02.jpg" alt="Aluminum Phone Stand ราคา 299 บาท">
                     </div>
-                    <div class="product-body">
+                    <div class="product-info">
                         <h3>Aluminum Phone Stand</h3>
-                        <p class="product-desc">แท่นวางสมาร์ตโฟนวัสดุอะลูมิเนียมแข็งแรง ปรับระดับมุมมองได้อิสระ</p>
-                        <div class="product-footer">
-                            <span class="product-price">299 บาท</span>
-                            <button class="btn btn-primary order-trigger" data-product="Aluminum Phone Stand — ราคา 299 บาท">สั่งซื้อสินค้า</button>
+                        <p>แท่นวางสมาร์ตโฟนวัสดุอะลูมิเนียมแข็งแรง ทนทาน ปรับมุมมองได้หลากหลาย ขนาดกะทัดรัด</p>
+                        <div class="product-bottom">
+                            <div class="price-box">
+                                <span class="price-label">ราคาเพียง</span>
+                                <span class="price-value">299 บาท</span>
+                            </div>
+                            <button class="btn btn-primary order-btn" data-name="Aluminum Phone Stand" data-price="299 บาท">สั่งซื้อสินค้า</button>
                         </div>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- 5. โปรโมชั่นพิเศษ (Promotion Banner) -->
+    <!-- Promotion Section -->
     <section id="promotion" class="promotion">
         <div class="container">
-            <div class="promo-card">
-                <div class="promo-image-box">
-                    <img src="images/promotion.jpg" alt="โปรโมชั่นเซต 799 บาท">
+            <div class="promo-wrapper">
+                <div class="promo-media">
+                    <img src="images/promotion.png" alt="โปรโมชั่นซื้อ Earbuds พร้อม Phone Stand ในราคาเซต 799 บาท">
                 </div>
-                <div class="promo-content">
-                    <span class="promo-tag">SPECIAL COMBO SET</span>
-                    <h2>ซื้อ Earbuds พร้อม Phone Stand ในราคาเซต 799 บาท</h2>
-                    <p>จับคู่ความคุ้มค่า ครบจบในเซตเดียว (ประหยัดทันที 99 บาท จากราคาปกติ 898 บาท) ยกระดับโต๊ะทำงานและความบันเทิงของคุณให้สมบูรณ์แบบ</p>
-                    <div class="promo-pricing">
-                        <span class="price-old">ปกติ 898 บาท</span>
-                        <span class="price-highlight">799 บาท</span>
+                <div class="promo-details">
+                    <div class="promo-badge">
+                        <img src="images/icon-promotion.png" alt="โปรโมชั่นพิเศษ">
+                        <span>โปรคู่สุดคุ้ม!</span>
                     </div>
-                    <button class="btn btn-primary btn-lg order-trigger" data-product="เซตโปรโมชั่น: Wireless Earbuds + Aluminum Phone Stand (799 บาท)">รับสิทธิ์โปรโมชั่นเซตนี้</button>
+                    <h2>ซื้อ Earbuds พร้อม Phone Stand ในราคาเซต 799 บาท</h2>
+                    <p>จับคู่ความคุ้มค่า ซื้อพร้อมกันประหยัดกว่า! รับครบทั้ง <strong>Wireless Earbuds</strong> และ <strong>Aluminum Phone Stand</strong> (ซื้อแยกปกติราคา 898 บาท ประหยัดทันที 99 บาท)</p>
+                    <div class="promo-price-row">
+                        <span class="old-price">ปกติ 898 บาท</span>
+                        <span class="set-price">799 บาท</span>
+                    </div>
+                    <button class="btn btn-primary btn-large order-btn" data-name="เซตโปรโมชั่น: Wireless Earbuds + Aluminum Phone Stand" data-price="799 บาท">รับสิทธิ์โปรโมชั่นเซตนี้</button>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 6. การรับประกันและบริการ (Service Guarantee) -->
-    <section class="guarantee">
-        <div class="container guarantee-box">
-            <img src="images/icon-01.png" alt="Service Guarantee" class="guarantee-icon">
-            <p><strong>มั่นใจทุกการสั่งซื้อ:</strong> บริการจัดส่งรวดเร็วทั่วประเทศ พร้อมรับประกันสินค้าทุกชิ้นจาก <strong>PIXEL HUB</strong></p>
-        </div>
-    </section>
-
-    <!-- 7. ส่วนท้ายเว็บไซต์ (Footer) -->
-    <footer class="footer">
+    <!-- Footer -->
+    <footer id="footer" class="footer">
         <div class="container footer-grid">
-            <div class="footer-brand">
-                <img src="images/logo.png" alt="PIXEL HUB Logo" class="footer-logo">
-                <div>
-                    <p class="copyright">&copy; 2026 PIXEL HUB</p>
-                    <p class="disclaimer">หมายเหตุ: ข้อมูลธุรกิจ ราคา และโปรโมชั่นเป็นข้อมูลจำลองเพื่อการศึกษาเท่านั้น</p>
+            <div class="footer-about">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="PIXEL HUB Logo">
+                    <span>PIXEL HUB</span>
                 </div>
+                <p>ธุรกิจจำหน่ายอุปกรณ์เทคโนโลยีและ Gadget สำหรับนักศึกษา เกมเมอร์ และวัยทำงาน อายุ 18–35 ปี</p>
             </div>
-            <a href="#top" class="btn-back-top">กลับขึ้นด้านบน &uarr;</a>
+
+            <div class="footer-contact">
+                <h4>
+                    <img src="images/icon-contact.png" alt="ติดต่อเรา">
+                    ช่องทางติดต่อสอบถาม
+                </h4>
+                <p>เปิดให้บริการทุกวัน: 09:00 – 21:00 น.</p>
+                <p>อีเมล: support@pixelhub-demo.com | โทร: 02-000-8136</p>
+            </div>
+
+            <div class="footer-action">
+                <a href="#home" class="btn btn-secondary">กลับขึ้นด้านบน &uarr;</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 PIXEL HUB (PH8136) — ข้อมูลธุรกิจ ราคา และโปรโมชั่นเป็นข้อมูลจำลองเพื่อการศึกษาเท่านั้น</p>
+            </div>
         </div>
     </footer>
 
-    <!-- หน้าต่างแจ้งเตือนเมื่อกดปุ่มสั่งซื้อ (Modal) -->
-    <div id="orderModal" class="modal">
-        <div class="modal-dialog">
-            <button class="modal-close" id="closeModalBtn">&times;</button>
-            <h3>บันทึกรายการสั่งซื้อจำลอง</h3>
-            <p id="modalProductText" class="modal-product-name"></p>
-            <p class="modal-info">ขอบคุณที่สนใจสินค้าจาก PIXEL HUB ระบบได้บันทึกรายการจำลองของคุณเรียบร้อยแล้ว</p>
-            <button class="btn btn-primary" id="confirmModalBtn">ตกลง</button>
+    <!-- Order Simulation Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-card">
+            <button class="modal-close" id="closeModal" aria-label="ปิดหน้าต่าง">&times;</button>
+            <img src="images/icon-products.png" alt="ยืนยันรายการ" class="modal-icon">
+            <h3>ยืนยันรายการสั่งซื้อจำลอง</h3>
+            <div class="modal-summary">
+                <p id="modalItemName"></p>
+                <span id="modalItemPrice" class="modal-price"></span>
+            </div>
+            <p class="modal-note">ระบบได้บันทึกรายการสั่งซื้อจำลองเรียบร้อยแล้ว (จัดทำเพื่อการศึกษาเท่านั้น)</p>
+            <button class="btn btn-primary" id="confirmOrderBtn">ตกลง</button>
         </div>
     </div>
 
