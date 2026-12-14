@@ -9,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
             navbarMenu.classList.toggle('show');
         });
 
-        // ปิดเมนูอัตโนมัติเมื่อกดเลือกลิงก์
         navItems.forEach(item => {
             item.addEventListener('click', () => {
                 navbarMenu.classList.remove('show');
